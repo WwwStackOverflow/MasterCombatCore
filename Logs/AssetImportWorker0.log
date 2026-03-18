@@ -1,0 +1,2342 @@
+Using pre-set license
+Built from '2022.3/china_unity/release' branch; Version is '2022.3.62f2c1 (92e6e6be66dc) revision 9627366'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 24528 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.62f2c1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+D:/Www_Test/Unity_Sample/MasterCombatCoreVisual
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+6392
+Successfully changed project path to: D:/Www_Test/Unity_Sample/MasterCombatCoreVisual
+D:/Www_Test/Unity_Sample/MasterCombatCoreVisual
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [10168]  Target information:
+
+Player connection [10168]  * "[IP] 192.168.3.9 [Port] 0 [Flags] 2 [Guid] 2152564204 [EditorId] 2152564204 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-HCTH3I0) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10168]  * "[IP] 198.18.0.1 [Port] 0 [Flags] 2 [Guid] 2152564204 [EditorId] 2152564204 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-HCTH3I0) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10168] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10168] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+Refreshing native plugins compatible for Editor in 10.91 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62f2c1 (92e6e6be66dc)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Www_Test/Unity_Sample/MasterCombatCoreVisual/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1060 6GB (ID=0x1c03)
+    Vendor:   NVIDIA
+    VRAM:     6043 MB
+    Driver:   31.0.15.3129
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56980
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.093162 seconds.
+- Loaded All Assemblies, in  0.805 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 468 ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.929 seconds
+Domain Reload Profiling: 1715ms
+	BeginReloadAssembly (242ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (53ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (216ms)
+	LoadAllAssembliesAndSetupDomain (261ms)
+		LoadAssemblies (234ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (254ms)
+			TypeCache.Refresh (252ms)
+				TypeCache.ScanAssembly (228ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (930ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (861ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (608ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (4ms)
+			ProcessInitializeOnLoadAttributes (159ms)
+			ProcessInitializeOnLoadMethodAttributes (85ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.159 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+[ScriptCompilation] NOT recompiling all scripts because this is an import worker process. Reason to compile was: Define symbols changed
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.055 seconds
+Domain Reload Profiling: 2201ms
+	BeginReloadAssembly (288ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (55ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (106ms)
+	LoadAllAssembliesAndSetupDomain (680ms)
+		LoadAssemblies (610ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (272ms)
+			TypeCache.Refresh (243ms)
+				TypeCache.ScanAssembly (223ms)
+			ScanForSourceGeneratedMonoScriptInfo (20ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1056ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (836ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (55ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (180ms)
+			ProcessInitializeOnLoadAttributes (514ms)
+			ProcessInitializeOnLoadMethodAttributes (30ms)
+			AfterProcessingInitializeOnLoad (49ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Refreshing native plugins compatible for Editor in 4.92 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3382 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 19 unused Assets / (54.6 KB). Loaded Objects now: 3851.
+Memory consumption went from 124.3 MB to 124.2 MB.
+Total: 3.239500 ms (FindLiveObjects: 0.292200 ms CreateObjectMapping: 0.301800 ms MarkObjects: 2.547900 ms  DeleteObjects: 0.096200 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 6017.988866 seconds.
+  path: Assets/SoftKitty/Shared/Editor/TitleBox.png
+  artifactKey: Guid(9ac98197883d1d04599db4adf960fe31) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/TitleBox.png using Guid(9ac98197883d1d04599db4adf960fe31) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '3b804904bb10bc9379121d04641f082a') in 0.289236 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/SoftKitty/Data/SGD_Settings.asset
+  artifactKey: Guid(167271498f7b6ec469c40c692f3aff46) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Data/SGD_Settings.asset using Guid(167271498f7b6ec469c40c692f3aff46) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'aeec87326399219fae31d71515758558') in 0.035701 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In/URP_Demo.unitypackage
+  artifactKey: Guid(ad017647dd9cddd4a9f64182d5c0a970) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In/URP_Demo.unitypackage using Guid(ad017647dd9cddd4a9f64182d5c0a970) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '35029cda6819150bd5cd0ec6fb6e2ec4') in 0.006047 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/RootNode.cs
+  artifactKey: Guid(2c2e267478de4d848806c40773ed058d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/RootNode.cs using Guid(2c2e267478de4d848806c40773ed058d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '5461d3657aad18cbe77663c2a434489f') in 0.015095 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Cache/Note.txt
+  artifactKey: Guid(dc125d43ef55b9c4fa36bd15623a8e1e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Cache/Note.txt using Guid(dc125d43ef55b9c4fa36bd15623a8e1e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '445fc00329d58df8f3d3aaa693864e08') in 0.016671 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Editor/CombatDamage_Inspector.cs
+  artifactKey: Guid(0ebc8e9545f1d394baf48a02b1c0affa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Editor/CombatDamage_Inspector.cs using Guid(0ebc8e9545f1d394baf48a02b1c0affa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'b1b9506d6cce39f2fb22ff0fd008ba07') in 0.007014 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Scripts/Graph/OverTimeEffectInstance.cs
+  artifactKey: Guid(f22fdb5e6dea53e43b86b56614b0718e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Scripts/Graph/OverTimeEffectInstance.cs using Guid(f22fdb5e6dea53e43b86b56614b0718e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '818bf20ebb771f34172622540f261ab8') in 0.017486 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Sprites/Shared_ui.png
+  artifactKey: Guid(cec9663a2fad9b64abe1c9eb3d3def57) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Sprites/Shared_ui.png using Guid(cec9663a2fad9b64abe1c9eb3d3def57) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f03b7f06c833ac8af0567e3cd2957091') in 0.059185 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Gizmos/ScriptIcon.png
+  artifactKey: Guid(59b668c162c65844295cd56e71aac6ba) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Gizmos/ScriptIcon.png using Guid(59b668c162c65844295cd56e71aac6ba) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c3c3d1b681840946e253047b1dcaf50a') in 0.022978 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/DarkBox.png
+  artifactKey: Guid(dbe1d2f66d4aafe45b9435a91fc8866e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/DarkBox.png using Guid(dbe1d2f66d4aafe45b9435a91fc8866e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '4c63085a6d7c28b4990661b3ca510e40') in 0.034508 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Gizmos/DataIcon.png
+  artifactKey: Guid(afb870cb129a88d4ab3b987061d893bc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Gizmos/DataIcon.png using Guid(afb870cb129a88d4ab3b987061d893bc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '455dc4b97181b505277bbfdacaa36daa') in 0.018842 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Copy.png
+  artifactKey: Guid(1f237a653742a394a85d03c7e0fd845d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Copy.png using Guid(1f237a653742a394a85d03c7e0fd845d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '3cee84b92b918e488077219718d83c5e') in 0.035686 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Presets/Buff_Berserker.asset
+  artifactKey: Guid(b1d41fb9ec1f01b4b82cb13b3aad2b79) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Presets/Buff_Berserker.asset using Guid(b1d41fb9ec1f01b4b82cb13b3aad2b79) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '34302205996c841359c5702b41478c3d') in 0.129938 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomEnum.uxml
+  artifactKey: Guid(aa3ac3b3ea4906b4a96027f0d8bcbbe6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomEnum.uxml using Guid(aa3ac3b3ea4906b4a96027f0d8bcbbe6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '234288f8d8f841e73f3fe9b7ea097153') in 0.054545 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomInt_Variable.uxml
+  artifactKey: Guid(0c3e30ac2a489934182b59fcd80962ba) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomInt_Variable.uxml using Guid(0c3e30ac2a489934182b59fcd80962ba) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '4b3b65a9493244b859ba92f23300481e') in 0.021470 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomSeparator.uxml
+  artifactKey: Guid(4dd69db3deec2f24fb0453caea5489f8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomSeparator.uxml using Guid(4dd69db3deec2f24fb0453caea5489f8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1246dd347f09f0d905935226e561c3f3') in 0.022312 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/SoftKittyJobs.cs
+  artifactKey: Guid(ae58e8d861a1add46a11a71c1777c4fc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/SoftKittyJobs.cs using Guid(ae58e8d861a1add46a11a71c1777c4fc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'ed8767f9b833f586fd5af889cb152b9b') in 0.007239 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/HoverEffect.cs
+  artifactKey: Guid(e4c06762a0997d846b995b19b3dd9312) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/HoverEffect.cs using Guid(e4c06762a0997d846b995b19b3dd9312) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a7ab62d534bebb21ccfb2a903b2e9d05') in 0.007439 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/SoftKitty/Shared/Editor/EntityManagerObject_Inspector.cs
+  artifactKey: Guid(247d3d8143044964980d15a2cd2350a5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/EntityManagerObject_Inspector.cs using Guid(247d3d8143044964980d15a2cd2350a5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'cfe8f209bdd8fa918b4728f599705ccd') in 0.008639 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Documentation/OnlineDocumentation.txt
+  artifactKey: Guid(3fd7368b313ad894084a70ae0ea1f0db) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Documentation/OnlineDocumentation.txt using Guid(3fd7368b313ad894084a70ae0ea1f0db) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c0c8433cf8cb398092a78f3fe2073a26') in 0.040587 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Editor/Utils.cs
+  artifactKey: Guid(e7974292adbc8f04980dce2ef0a8e483) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Editor/Utils.cs using Guid(e7974292adbc8f04980dce2ef0a8e483) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '7d3aced53361abcbcf7273ba8fc8d9ba') in 0.009186 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Button.png
+  artifactKey: Guid(3644f6759554bad4b88346a9305927bb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Button.png using Guid(3644f6759554bad4b88346a9305927bb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e63f445ed7603b609846addda675b510') in 0.035247 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/SoftKitty/Shared/Sprites/GraphInterface.png
+  artifactKey: Guid(b3e7e8e38ace138489249ef690d4c143) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Sprites/GraphInterface.png using Guid(b3e7e8e38ace138489249ef690d4c143) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '6a5f8ec51991a3fbb99a5242e87d9ca2') in 0.056602 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Presets/GeneralDamageAdvanced.asset
+  artifactKey: Guid(63a1383f2b611cf48bc7094612674ca4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Presets/GeneralDamageAdvanced.asset using Guid(63a1383f2b611cf48bc7094612674ca4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'fabdc9fb61fe6e6e7c22f188393a1561') in 0.178440 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/GraphView/logo.png
+  artifactKey: Guid(69b0ab6b189b74b449ae76c280f9e2aa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/GraphView/logo.png using Guid(69b0ab6b189b74b449ae76c280f9e2aa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'bf4be4cfc3d85d9bccbf551fba8a3104') in 0.020875 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/GraphView/MasterGraphWindow.cs
+  artifactKey: Guid(5fc29584678cda34597fa27492630152) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/GraphView/MasterGraphWindow.cs using Guid(5fc29584678cda34597fa27492630152) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f65e2010630ddf739bf7734476a10039') in 0.009655 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Tools/CustomGraphInterfaceTool.cs
+  artifactKey: Guid(8a44c806885caf5449bb1c60199fdb02) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Tools/CustomGraphInterfaceTool.cs using Guid(8a44c806885caf5449bb1c60199fdb02) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '00cc14ee918452f722a0faf38fd17847') in 0.008694 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/OverTimeEffectObject_SettingsProvider.cs
+  artifactKey: Guid(c4102f7478de4a14a95c2084f1418702) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/OverTimeEffectObject_SettingsProvider.cs using Guid(c4102f7478de4a14a95c2084f1418702) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c245b65299d3b1f46fef1f186249d212') in 0.008717 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/TriggerNode.cs
+  artifactKey: Guid(0f567657ae65dd045939540c7713b7a5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/TriggerNode.cs using Guid(0f567657ae65dd045939540c7713b7a5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c939f93a6e0a08c234b50efe14096eb6') in 0.006978 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/TriggerNode.uxml
+  artifactKey: Guid(3e412be2e7424f14a8d853288ab7d761) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/TriggerNode.uxml using Guid(3e412be2e7424f14a8d853288ab7d761) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'cae3bb1b7dc95f7ebe1a71ddffcc6134') in 0.035732 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/VariableNode.uxml
+  artifactKey: Guid(0ddcd16c603bcd1409d96b70825446c0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/VariableNode.uxml using Guid(0ddcd16c603bcd1409d96b70825446c0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '87a1b6503ca60345965ceb40be9ab3bc') in 0.024123 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataObject/DataObject.cs
+  artifactKey: Guid(f7990ab3d630a7f418b18e9c2b745e93) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataObject/DataObject.cs using Guid(f7990ab3d630a7f418b18e9c2b745e93) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '08d06c9df2d7abb8849b4b444a68f7d5') in 0.008221 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataObject/AttributeObject.cs
+  artifactKey: Guid(79f0368567dc105439df6e64ea082034) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataObject/AttributeObject.cs using Guid(79f0368567dc105439df6e64ea082034) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'dae4f39fe49e341d3d63f5cbcf37787b') in 0.007385 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/Action.cs
+  artifactKey: Guid(fb3a9bd0c05dd1243879f2fdafef9ee1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/Action.cs using Guid(fb3a9bd0c05dd1243879f2fdafef9ee1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '31b438f2a8a8ecbbdbb1254130c7c5cd') in 0.021497 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataObject/OverTimeEffect.cs
+  artifactKey: Guid(65f5e68ac78f14f4395300fe74e7a661) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataObject/OverTimeEffect.cs using Guid(65f5e68ac78f14f4395300fe74e7a661) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'fea80dc071049a8d3d62087fceb52f7c') in 0.009791 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Warning.png
+  artifactKey: Guid(425a2403ccc2f5a45b43716d90184eb3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Warning.png using Guid(425a2403ccc2f5a45b43716d90184eb3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f7a7f9fcf797875f645c410a6ce5cf63') in 0.032517 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UI/SlideToggle.cs
+  artifactKey: Guid(edaefd78f6e7bd34a88dcbefc72080a8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UI/SlideToggle.cs using Guid(edaefd78f6e7bd34a88dcbefc72080a8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'bb16584ea4b0370534cf52181c187d8b') in 0.006702 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/NodeTitle.uxml
+  artifactKey: Guid(be93409e828822841a22b40878a8192e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/NodeTitle.uxml using Guid(be93409e828822841a22b40878a8192e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '85a5801a8a07c768b5499354d3828f7a') in 0.027856 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scenes/SampleScene.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'cca4113f35fb30a7cc4604ba8f27c239') in 0.004895 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/SoftKitty/Shared/Editor/DataLogo.png
+  artifactKey: Guid(0a85c45d82e5d0d4c9962a0dafd59c32) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/DataLogo.png using Guid(0a85c45d82e5d0d4c9962a0dafd59c32) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '02accd73abd67294fc5580872072c579') in 0.018927 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/AttributeObject_SettingsProvider.cs
+  artifactKey: Guid(67cb10a07a2752644872e3449b342678) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/AttributeObject_SettingsProvider.cs using Guid(67cb10a07a2752644872e3449b342678) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c7d22d821b564faefcc170edf1fc6e4c') in 0.007258 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/CustomStickyNote.cs
+  artifactKey: Guid(8f55da35fe09fc24aa47638e3c98b449) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/CustomStickyNote.cs using Guid(8f55da35fe09fc24aa47638e3c98b449) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '5d204d750c98e2e6a384a487141bbf46') in 0.008094 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Gizmos/GraphIcon.png
+  artifactKey: Guid(a41a9ff190f2bcf419662b64663157da) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Gizmos/GraphIcon.png using Guid(a41a9ff190f2bcf419662b64663157da) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c27e0446ce5245ca17f4b0d96d15ea38') in 0.021707 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/CustomGroupEditor.cs
+  artifactKey: Guid(d1b0e958bce90ca4799dc1f479a3797a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/CustomGroupEditor.cs using Guid(d1b0e958bce90ca4799dc1f479a3797a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f23bf33e501ebd6c75bc2b00cfeed895') in 0.006425 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Line.png
+  artifactKey: Guid(0444052e8f009124bb0fa10f08d0f224) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Line.png using Guid(0444052e8f009124bb0fa10f08d0f224) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9d9dddc55c2d501ee19b077c3c1101fe') in 0.030920 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Resources/SoftKittyShared/HintManager.prefab
+  artifactKey: Guid(8b287d11ac55d6140bdd46ef53d1342c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Resources/SoftKittyShared/HintManager.prefab using Guid(8b287d11ac55d6140bdd46ef53d1342c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '218e3ede126f68130aecc70f32c8e14b') in 0.037736 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 23
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/EntityComponent_Inspector.cs
+  artifactKey: Guid(12451e398936aeb46bb560e94b949bdb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/EntityComponent_Inspector.cs using Guid(12451e398936aeb46bb560e94b949bdb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '84451193d43a10bc55953e0bdc9740b2') in 0.008636 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomPanel.uxml
+  artifactKey: Guid(148fd12daea0ec843ab884b684328cea) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomPanel.uxml using Guid(148fd12daea0ec843ab884b684328cea) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '7b0aed618f816d3a58b56eff5dc7e9b0') in 0.024402 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Scripts/Core/CombatManager.cs
+  artifactKey: Guid(f6aa961148fdedb41917bb0e54e3a2fc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Scripts/Core/CombatManager.cs using Guid(f6aa961148fdedb41917bb0e54e3a2fc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a3f4606cf4b31b7479343414256b114d') in 0.007509 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/ActionNode.cs
+  artifactKey: Guid(c95fdc5424c4b2b4eafe6a236d7beb91) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/ActionNode.cs using Guid(c95fdc5424c4b2b4eafe6a236d7beb91) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1c4b7e8343260602fd88585674c3378c') in 0.006889 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Style/ToolBox.uss
+  artifactKey: Guid(464f79271082aed4a80398584deb24cc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Style/ToolBox.uss using Guid(464f79271082aed4a80398584deb24cc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e77a7e98e930c27f0fd16c4573f3a40c') in 0.010681 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomBool_Variable.uxml
+  artifactKey: Guid(59cd2f5d94fea5b42928942744a1f670) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomBool_Variable.uxml using Guid(59cd2f5d94fea5b42928942744a1f670) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9869102baea3180e3d8c944d87bdd6b8') in 0.024730 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Gameplay/GameManager.cs
+  artifactKey: Guid(28da1ac9cf8fdb44abf858122ca6fa95) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Gameplay/GameManager.cs using Guid(28da1ac9cf8fdb44abf858122ca6fa95) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '02156b9a085b7a2b52d7b1543265575d') in 0.007412 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Presets/DoT_Frost.asset
+  artifactKey: Guid(98956252cb520ce41a2d793a6dc3c01e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Presets/DoT_Frost.asset using Guid(98956252cb520ce41a2d793a6dc3c01e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '77b7320b886ecb909de51367f8b0b8b5') in 0.050525 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/AttributeObject_Inspector.cs
+  artifactKey: Guid(564e5877ff17de64dbfe7afa2b9c21f7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/AttributeObject_Inspector.cs using Guid(564e5877ff17de64dbfe7afa2b9c21f7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '2df49b6166e2d979d6fd65bcebe13181') in 0.007368 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Editor/CustomHierarchyMenu.cs
+  artifactKey: Guid(648f6d78b17229c41a100922a938cca8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Editor/CustomHierarchyMenu.cs using Guid(648f6d78b17229c41a100922a938cca8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'df8e098ba74564caa8a39d9c985c0801') in 0.007822 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/GraphView/GraphObject_Inspector.cs
+  artifactKey: Guid(d8d4c78e7339a0841a45aacf3034e1c7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/GraphView/GraphObject_Inspector.cs using Guid(d8d4c78e7339a0841a45aacf3034e1c7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c5336b99d411891cc24d44d371337a86') in 0.006172 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/GraphView/MasterGraphView.cs
+  artifactKey: Guid(e3f1022453d65db42bbf69ee5c44dcaf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/GraphView/MasterGraphView.cs using Guid(e3f1022453d65db42bbf69ee5c44dcaf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'be1c05bb4b76287dfc3740122f14f15c') in 0.007315 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/HandlerRuntimeState.cs
+  artifactKey: Guid(cd81586e8f3430749b9570e7d7502bda) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/HandlerRuntimeState.cs using Guid(cd81586e8f3430749b9570e7d7502bda) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'dc3f313889fbea8a218ceaedc4bbdc0f') in 0.008129 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/AnimationAction_interface.txt
+  artifactKey: Guid(5d9914f13cf980146b0f31fd207c6ad1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/AnimationAction_interface.txt using Guid(5d9914f13cf980146b0f31fd207c6ad1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f467dace2373c108f7cf9e2cb41456ff') in 0.014931 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/CustomDataAction.cs
+  artifactKey: Guid(ec14f70a57240bc488d410d810566941) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/CustomDataAction.cs using Guid(ec14f70a57240bc488d410d810566941) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e596692fc821cbe7f48c3bcb3b3804b4') in 0.008799 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/AttributeChangeAction_interface.txt
+  artifactKey: Guid(08803088b1c91e243bd425a772bb96e0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/AttributeChangeAction_interface.txt using Guid(08803088b1c91e243bd425a772bb96e0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a4c7a46d708533e159b8b768dd451724') in 0.017187 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/VariableClass.cs
+  artifactKey: Guid(3cced4e892241de47b0aca0177c885f4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/VariableClass.cs using Guid(3cced4e892241de47b0aca0177c885f4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '591592118498af80dc3854b6969520ee') in 0.011134 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/MathClass.cs
+  artifactKey: Guid(d0fe80f35e70ace44b476a50c1fa2ec6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/MathClass.cs using Guid(d0fe80f35e70ace44b476a50c1fa2ec6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '44be2a807ae0a4675f19b210e2d9ff8c') in 0.007204 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/DestroyAction_interface.txt
+  artifactKey: Guid(8a382fb27a532d84fa19ae910961b651) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/DestroyAction_interface.txt using Guid(8a382fb27a532d84fa19ae910961b651) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '906c5c9b5cee89521c7435d9cb9c13c2') in 0.032055 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/Handler.cs
+  artifactKey: Guid(8cfd295c1f637eb42ad5aebb53d9b670) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/Handler.cs using Guid(8cfd295c1f637eb42ad5aebb53d9b670) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '0c2930d98765b0767a13abfdc8915f61') in 0.010011 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/Trigger.cs
+  artifactKey: Guid(da3c5508e83fe14439abd1d64b42614b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/Trigger.cs using Guid(da3c5508e83fe14439abd1d64b42614b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1d9d0d149e45918ebc03c8ee83c66e6d') in 0.007539 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/GraphObject.cs
+  artifactKey: Guid(2fe0be65fc07ae641aa26c8a82c52614) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/GraphObject.cs using Guid(2fe0be65fc07ae641aa26c8a82c52614) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '3cd038db8515f0027809358800586097') in 0.007318 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/CustomGroup.cs
+  artifactKey: Guid(b894aa24471809243a13d2a9d8c83f12) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/CustomGroup.cs using Guid(b894aa24471809243a13d2a9d8c83f12) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '6a57b6b8aa6f6326870138dbc54b4b20') in 0.008473 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/EventAction_interface.txt
+  artifactKey: Guid(96ed39bfa6545e441bb6f9c8b2db4e20) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/EventAction_interface.txt using Guid(96ed39bfa6545e441bb6f9c8b2db4e20) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'bf2dc70b0b29aaf22f9a6f973c5d345a') in 0.012367 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/Condition.cs
+  artifactKey: Guid(751d7044dc0eb914c9489a605bb9cc92) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/Condition.cs using Guid(751d7044dc0eb914c9489a605bb9cc92) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '923f30ba883d28b7918c5a238ae36487') in 0.008037 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/Root.cs
+  artifactKey: Guid(921a88292f3751b4d9d41859b2f20373) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/Root.cs using Guid(921a88292f3751b4d9d41859b2f20373) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '37d34e65ea393df73d2ce6c7dbc051db') in 0.010409 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/NodeBase.cs
+  artifactKey: Guid(8319240e5ce33a746b3545fe4ebf05b4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/NodeBase.cs using Guid(8319240e5ce33a746b3545fe4ebf05b4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1ebda9866e9ee20b1f4a919e8e2f82c2') in 0.007412 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/BranchClass.cs
+  artifactKey: Guid(7f2d46d642b74704fa1512e69f5bd7cf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/BranchClass.cs using Guid(7f2d46d642b74704fa1512e69f5bd7cf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e416719141bef78e9f54dca217a79834') in 0.008424 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/InstantiateAction.cs
+  artifactKey: Guid(60547c3d8a1df6b41996c407e2139521) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/InstantiateAction.cs using Guid(60547c3d8a1df6b41996c407e2139521) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '453d33f1a5311b7b9d181b5e9935209d') in 0.008703 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/DestroyAction.cs
+  artifactKey: Guid(cc5243e7128cc094cac1c32b4a6d2d58) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/DestroyAction.cs using Guid(cc5243e7128cc094cac1c32b4a6d2d58) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '0e342a77e82cab0b5023966e5d9d241e') in 0.007421 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataObject/OverTimeEffectObject.cs
+  artifactKey: Guid(85580513fbe664641962ea038e27d0dd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataObject/OverTimeEffectObject.cs using Guid(85580513fbe664641962ea038e27d0dd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'd42bc7dc01c95f9a779100e22108e56e') in 0.009242 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/HintManager.cs
+  artifactKey: Guid(c31ef63185a39d64a93177be9a339640) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/HintManager.cs using Guid(c31ef63185a39d64a93177be9a339640) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'feb3d0c15338592512189bdf40426e35') in 0.006919 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Up.png
+  artifactKey: Guid(57bf3c0b300da3848b194182b224a37e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Up.png using Guid(57bf3c0b300da3848b194182b224a37e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'cc05ea54a426d2e7719bda25053deacc') in 0.024499 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Resources/SoftKittyShared/SoundManager.prefab
+  artifactKey: Guid(50854fba099c251478daeef0b3ef4e1f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Resources/SoftKittyShared/SoundManager.prefab using Guid(50854fba099c251478daeef0b3ef4e1f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '2bda3b8260d3d88fc6e259bbf5a781a7') in 0.021461 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/BranchNode.cs
+  artifactKey: Guid(3c081577d09b93c44a2772b6215474ca) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/BranchNode.cs using Guid(3c081577d09b93c44a2772b6215474ca) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '6b7373d066d7b5b6b5c48b968f0d23ef') in 0.007961 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataObject/EntityManagerObject.cs
+  artifactKey: Guid(ff6002efa7c07d34184f04325fbac21d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataObject/EntityManagerObject.cs using Guid(ff6002efa7c07d34184f04325fbac21d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'd924c9c43718001d743729d3b29be92c') in 0.008359 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/EntityNode.cs
+  artifactKey: Guid(ec9df503937e847458e6681771db450f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/EntityNode.cs using Guid(ec9df503937e847458e6681771db450f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'd4ed3c2136de5d0ead76772113bb5daa') in 0.007281 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Duplicate.png
+  artifactKey: Guid(9babde001a32f7047887ad7b5845adc5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Duplicate.png using Guid(9babde001a32f7047887ad7b5845adc5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '53a588983663ed01335c77b6f8f0bdca') in 0.029130 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Scripts/Core/CombatDamage.cs
+  artifactKey: Guid(ea6f2572511390b4e9557f16665b1a49) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Scripts/Core/CombatDamage.cs using Guid(ea6f2572511390b4e9557f16665b1a49) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'af0f786700715df285089881be08e4f3') in 0.007320 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Help.png
+  artifactKey: Guid(af2c366272076ae45a6e04ccc2487a57) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Help.png using Guid(af2c366272076ae45a6e04ccc2487a57) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c0ea779bf77fdcf909ad48ba1883ee7d') in 0.036394 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/DataIcon.png
+  artifactKey: Guid(aea956ec27314b646b5be56bd573849b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/DataIcon.png using Guid(aea956ec27314b646b5be56bd573849b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'ba81544af8040c1a710ac5a43d64497d') in 0.022904 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/ToolBox.uxml
+  artifactKey: Guid(a5f9cacf7c3d6724a8bbfaa47a626e7c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/ToolBox.uxml using Guid(a5f9cacf7c3d6724a8bbfaa47a626e7c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '0d36eac894e574749bc8a77bc3e0a277') in 0.024717 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/CustomHierarchyMenu.cs
+  artifactKey: Guid(7f6f4cb7bcfb31241846538909e05d2e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/CustomHierarchyMenu.cs using Guid(7f6f4cb7bcfb31241846538909e05d2e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'fda5bcc7d965e01672845116607b48a2') in 0.007926 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/DebugBox.uxml
+  artifactKey: Guid(e5dd9b6ae44d507478619d9da08ee976) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/DebugBox.uxml using Guid(e5dd9b6ae44d507478619d9da08ee976) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '5f28f1e8b8ab8a6e273a79b85bb8dcfc') in 0.018669 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/Note.cs
+  artifactKey: Guid(9d36db59db9435c478ba0410af563420) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/Note.cs using Guid(9d36db59db9435c478ba0410af563420) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '245bd90c01166cc204c6c02b24acd65b') in 0.008130 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/EntityDrawerUIE.cs
+  artifactKey: Guid(202780fe5ea5732469be8fe1abf1e227) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/EntityDrawerUIE.cs using Guid(202780fe5ea5732469be8fe1abf1e227) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '77e6bd667f7d01d943e68f5cc01078ea') in 0.007613 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/GraphClass.cs
+  artifactKey: Guid(f490f1d3f36b1494d913a3665124acce) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/GraphClass.cs using Guid(f490f1d3f36b1494d913a3665124acce) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '61bf70773e72c78d66858bee32a13027') in 0.008041 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/MathNode.uxml
+  artifactKey: Guid(a155d416dc5986240bc4ff691e628220) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/MathNode.uxml using Guid(a155d416dc5986240bc4ff691e628220) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a5eed6d12fea921622596f6b4065859b') in 0.056838 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/AngleDifferenceHandler_interface.txt
+  artifactKey: Guid(15c884de28a67e94b872f3340359d2cc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/AngleDifferenceHandler_interface.txt using Guid(15c884de28a67e94b872f3340359d2cc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'cc6d6c9e045d67b4ccfcf3cd813f191d') in 0.054111 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/RaycastHandler_interface.txt
+  artifactKey: Guid(b0d9f0cda70433e439af372beef69db5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/RaycastHandler_interface.txt using Guid(b0d9f0cda70433e439af372beef69db5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '38893ec66de33ca2b01993551c9b83c0') in 0.016060 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/EntityExistHandler_interface.txt
+  artifactKey: Guid(b930f1ad17396a24bbce8fe6a05ab252) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/EntityExistHandler_interface.txt using Guid(b930f1ad17396a24bbce8fe6a05ab252) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '85fda644bec08a1e1e5bbc797b17ecb0') in 0.018196 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TempAttributeChangeAction_interface.txt
+  artifactKey: Guid(8318d1c0c8471fc4c859a0b2a97fe1ba) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TempAttributeChangeAction_interface.txt using Guid(8318d1c0c8471fc4c859a0b2a97fe1ba) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '26ee14838493575c60a8d647ec5a97f4') in 0.030176 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TempAttributeChangeAction.cs
+  artifactKey: Guid(e0da2e043e082c24aafd20d001ced40f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TempAttributeChangeAction.cs using Guid(e0da2e043e082c24aafd20d001ced40f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '09f2478a4eea3be9871050dd8c0b1645') in 0.007636 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/OverTimeEffectAction.cs
+  artifactKey: Guid(0bd3c93601a4e2b4b8c2b858ec1bc9d8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/OverTimeEffectAction.cs using Guid(0bd3c93601a4e2b4b8c2b858ec1bc9d8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9f5fd066f7ea4396eaf79503339dae4d') in 0.009887 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/RaycastHandler.cs
+  artifactKey: Guid(e3dee78bb7eb23449abaebf2314f86ed) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/RaycastHandler.cs using Guid(e3dee78bb7eb23449abaebf2314f86ed) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c4d488309fbf38e304b2a28dc4322713') in 0.008067 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/PlaySoundAction.cs
+  artifactKey: Guid(28c8e9fe56240a549a13942c3dbcbf10) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/PlaySoundAction.cs using Guid(28c8e9fe56240a549a13942c3dbcbf10) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'd750f2654555d3c5508b38c3ba9502b8') in 0.008751 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/VariableCompareHandler_interface.txt
+  artifactKey: Guid(c183fa4c9d0fb4945973e20bc851e86d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/VariableCompareHandler_interface.txt using Guid(c183fa4c9d0fb4945973e20bc851e86d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'adb1383f40a83a5851b292c8622760eb') in 0.031213 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/AttributeValueHandler.cs
+  artifactKey: Guid(ee2dc00f4c7a3b54899fea4108f9e575) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/AttributeValueHandler.cs using Guid(ee2dc00f4c7a3b54899fea4108f9e575) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'd198dd91c8d005f4cc7be2c6e268cd58') in 0.009220 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/TagHandler.cs
+  artifactKey: Guid(d0b996ae3d9e3904c9c1969e3bfaf5fc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/TagHandler.cs using Guid(d0b996ae3d9e3904c9c1969e3bfaf5fc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'df64f438a93874e69dbdf04d2f9bacf0') in 0.008225 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/EventAction.cs
+  artifactKey: Guid(79f4bc895621c4e448687aacb2318f69) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/EventAction.cs using Guid(79f4bc895621c4e448687aacb2318f69) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '3e71882b39d708ff96ff884e8f152c6f') in 0.007926 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/DebugPanel.uxml
+  artifactKey: Guid(64425f39055a69c4081ebe2b955dfa58) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/DebugPanel.uxml using Guid(64425f39055a69c4081ebe2b955dfa58) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '37164fe1b39ad2bd07993496633e6041') in 0.045519 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/ConditionGroupNode.uxml
+  artifactKey: Guid(19655cf25ba3f184181af0f04a43d54c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/ConditionGroupNode.uxml using Guid(19655cf25ba3f184181af0f04a43d54c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'cb5b5b7d7121a7a8b42a8efa343c8667') in 0.020659 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomFloat_Variable.uxml
+  artifactKey: Guid(1b74a45c12a89d04c83ac7d3a5c565b8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomFloat_Variable.uxml using Guid(1b74a45c12a89d04c83ac7d3a5c565b8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '2b28577afd6e9b1bbe164a4f23220fb8') in 0.053142 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TeleportAction.cs
+  artifactKey: Guid(ffc9efe116b9f0b49824ae2542876b56) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TeleportAction.cs using Guid(ffc9efe116b9f0b49824ae2542876b56) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c92ac46b411a9e5699570112c896383b') in 0.009228 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/DestroyLater.cs
+  artifactKey: Guid(8f0e38e3e480d2343919c5cae110cbf5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/DestroyLater.cs using Guid(8f0e38e3e480d2343919c5cae110cbf5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '71e67492d62096d31ff1c6906c839cae') in 0.006881 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Presets/GeneralDamageSimple.asset
+  artifactKey: Guid(22366cf2cfd707c4bab912ce91b7c697) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Presets/GeneralDamageSimple.asset using Guid(22366cf2cfd707c4bab912ce91b7c697) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9c38eae80920a91b975bf97a6aaaea93') in 0.066481 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/OverTimeEffectAction_interface.txt
+  artifactKey: Guid(5ec16a2be6bd0d14a9c2ff4c45da57b7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/OverTimeEffectAction_interface.txt using Guid(5ec16a2be6bd0d14a9c2ff4c45da57b7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '7b4a95965cb5ae82ef491c2987558bd8') in 0.027715 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/CustomNode.cs
+  artifactKey: Guid(e23ce779581ee7846a28007836d51e0e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/CustomNode.cs using Guid(e23ce779581ee7846a28007836d51e0e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '25e34f7715753a2e555aa57936008ad5') in 0.009502 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/EntityManagerObject_SettingsProvider.cs
+  artifactKey: Guid(036337c10dda92344a55b9b166f02643) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/EntityManagerObject_SettingsProvider.cs using Guid(036337c10dda92344a55b9b166f02643) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '564259aa2b954997deab808c50e61816') in 0.007456 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/HintText.cs
+  artifactKey: Guid(14e489867e741614eabf55dc760faace) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/HintText.cs using Guid(14e489867e741614eabf55dc760faace) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c5c904c9d50de8b5f601c2bb841355c8') in 0.005937 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/VariableCompareHandler.cs
+  artifactKey: Guid(f6d49a0f5cd7efc468793fb745c4640b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/VariableCompareHandler.cs using Guid(f6d49a0f5cd7efc468793fb745c4640b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '4e65a2fc49241504651fd238f3c7bc9a') in 0.010001 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/SGD_Settings_Inspector.cs
+  artifactKey: Guid(c6f11131abe86694fbefa415f8366311) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/SGD_Settings_Inspector.cs using Guid(c6f11131abe86694fbefa415f8366311) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '967ed8777ab1becd3b2b35b77cbc24d3') in 0.007948 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataClass.cs
+  artifactKey: Guid(a6a79862dec989a48a9fb6f671ef5cdb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataClass.cs using Guid(a6a79862dec989a48a9fb6f671ef5cdb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '6583cf5d02be218e64e23fc09fced644') in 0.007538 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Style/Node.uss
+  artifactKey: Guid(e09e757ca5a251142b749eebf4515fd2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Style/Node.uss using Guid(e09e757ca5a251142b749eebf4515fd2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '5e1890649d4cceb330cb8853924871ba') in 0.011751 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/SoftKitty/Shared/Editor/DocumentationMenu.cs
+  artifactKey: Guid(6b4e7358c88c57a488ff15fd7e51eb70) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/DocumentationMenu.cs using Guid(6b4e7358c88c57a488ff15fd7e51eb70) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e89581fbc94cb831b1c34f831f51cd0e') in 0.008154 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/GraphView/GraphAssetOpener.cs
+  artifactKey: Guid(6f1a2f66316514f4d9137767ace69426) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/GraphView/GraphAssetOpener.cs using Guid(6f1a2f66316514f4d9137767ace69426) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e7c6aa85410bfc9ba05e7c9c8a414a2e') in 0.005585 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/SGD_SettingsProvider.cs
+  artifactKey: Guid(debac522a99c35b4297d0180c505245d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/SGD_SettingsProvider.cs using Guid(debac522a99c35b4297d0180c505245d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '88c15ca3895e06d0340e9814b0dc03ca') in 0.008160 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/InputProxy.cs
+  artifactKey: Guid(cd0cb5771e5c42741986e1e2bb2d9cf9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/InputProxy.cs using Guid(cd0cb5771e5c42741986e1e2bb2d9cf9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '6dbeb02f406bc12eb200211dd45bc658') in 0.007032 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/AdvAnimation.cs
+  artifactKey: Guid(ccbebd4f67d77b54790a8625a528fd19) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/AdvAnimation.cs using Guid(ccbebd4f67d77b54790a8625a528fd19) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'b66490dc7e0d48cf69d54f90b0be95eb') in 0.006582 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/MeshPreview.cs
+  artifactKey: Guid(790a113c521a1e3449c98feb2e5c17f5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/MeshPreview.cs using Guid(790a113c521a1e3449c98feb2e5c17f5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9013ce2af0520e0161292dec90365167') in 0.005945 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/HandlerNode.cs
+  artifactKey: Guid(fab972b1699027542a239ccea3a1bd76) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/HandlerNode.cs using Guid(fab972b1699027542a239ccea3a1bd76) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '6258b8e61211450722afdbfd20153279') in 0.007783 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Dot.png
+  artifactKey: Guid(bd84914e5ee75ea41b8309347f84c518) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Dot.png using Guid(bd84914e5ee75ea41b8309347f84c518) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a64950d0e189748a97d9763e68972284') in 0.035900 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/RootNode.uxml
+  artifactKey: Guid(2e1885488fe53424bbe1b778dee04295) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/RootNode.uxml using Guid(2e1885488fe53424bbe1b778dee04295) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1d2fe555ab6aade03ee8d64f7f2a555b') in 0.030245 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/OverTimeEffectObject_Inspector.cs
+  artifactKey: Guid(73aa910b36c2b3348828b0907597d8b0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/OverTimeEffectObject_Inspector.cs using Guid(73aa910b36c2b3348828b0907597d8b0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9faf9cbde6daaaae303fd83bef1c5d7f') in 0.007684 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/GroupPanel.png
+  artifactKey: Guid(a9d510c394560164fb86a302ba33795d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/GroupPanel.png using Guid(a9d510c394560164fb86a302ba33795d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '97db9226471a555ed1f0286ba812425a') in 0.022147 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Gameplay/EntityComponent.cs
+  artifactKey: Guid(873b6555fbaf0fc4d8bb17e42637b0ff) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Gameplay/EntityComponent.cs using Guid(873b6555fbaf0fc4d8bb17e42637b0ff) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'ed3b7bbe7384c13b2d86edb57defa10d') in 0.008802 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Reset.png
+  artifactKey: Guid(76f7014ccffaf7048ba89de9667fe7d5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Reset.png using Guid(76f7014ccffaf7048ba89de9667fe7d5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '22c046f511ccc4412af7fc71fb70526a') in 0.030745 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/ConditionGroupNode.cs
+  artifactKey: Guid(055f0fb28938ded4ebc1e90dfc5ea991) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/ConditionGroupNode.cs using Guid(055f0fb28938ded4ebc1e90dfc5ea991) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a078c6955b6deca70102202475cc6504') in 0.007082 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/EntityLogo.png
+  artifactKey: Guid(e05bbc7413ba4a34ba4f78a2124ce0ec) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/EntityLogo.png using Guid(e05bbc7413ba4a34ba4f78a2124ce0ec) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '07a28a65e0b54ecc5f30ae61eadebd13') in 0.026795 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/GraphRuntimeState.cs
+  artifactKey: Guid(58f0c758364ae134097139dbb5f55e5f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/GraphRuntimeState.cs using Guid(58f0c758364ae134097139dbb5f55e5f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9e44ada88ffb605ff67d91f8dcd1061c') in 0.008772 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/AnimationAction.cs
+  artifactKey: Guid(50abb534365d1ed4ba530970b033726f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/AnimationAction.cs using Guid(50abb534365d1ed4ba530970b033726f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9bd5e68b2518cf65f7b5185c7ca36ef9') in 0.009217 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/CustomDataAction_interface.txt
+  artifactKey: Guid(cf7b0640c3d2c7c40873b6729e35aa35) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/CustomDataAction_interface.txt using Guid(cf7b0640c3d2c7c40873b6729e35aa35) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '55fa2bcd0aa87f7ba55b9c4a23111a5e') in 0.012429 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In/Built-In_Demo.unitypackage
+  artifactKey: Guid(3d6af66f3f86f1a43865feb34dab0f7b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In/Built-In_Demo.unitypackage using Guid(3d6af66f3f86f1a43865feb34dab0f7b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '05201d30846a9121115eac0cf230de19') in 0.005812 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/TagHandler_interface.txt
+  artifactKey: Guid(fcf08416109af434b8819dd5c2450007) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/TagHandler_interface.txt using Guid(fcf08416109af434b8819dd5c2450007) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '8fe3bbb3bea1675f5f0307f31bf1ec07') in 0.009198 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Root/CombatRoot_interface.txt
+  artifactKey: Guid(6f1326e7346008c4da7f90f39d020036) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Root/CombatRoot_interface.txt using Guid(6f1326e7346008c4da7f90f39d020036) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '3550eb40d6bf83bc0d64de0e180855ce') in 0.015484 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/DistanceHandler_interface.txt
+  artifactKey: Guid(ef1603597a91b524eb7350da52f53e85) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/DistanceHandler_interface.txt using Guid(ef1603597a91b524eb7350da52f53e85) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e566b92499e77656dda10d2fc1a4314d') in 0.016695 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/TagCompareHandler.cs
+  artifactKey: Guid(95715e933aae6a44492af6fb65395104) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/TagCompareHandler.cs using Guid(95715e933aae6a44492af6fb65395104) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '4f124d43163d217d618873e4b9ee4366') in 0.013822 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/CustomNodeEditor.cs
+  artifactKey: Guid(9ee5c176455384e4d8f515767626d597) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/CustomNodeEditor.cs using Guid(9ee5c176455384e4d8f515767626d597) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '68a95ba6b04cb82c33c623f30a6d2c2e') in 0.006361 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/CombatLogo.png
+  artifactKey: Guid(6d456bef819ef1e4198b53381a052dd0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/CombatLogo.png using Guid(6d456bef819ef1e4198b53381a052dd0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'ba1f0780175e65ed2dcd16346f60e060') in 0.040060 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/GraphInstance.cs
+  artifactKey: Guid(c457cd432e78fc94982363d062459303) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/GraphInstance.cs using Guid(c457cd432e78fc94982363d062459303) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f35a7a528566041f156757bf51bf24b5') in 0.008982 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/SendMessageAction.cs
+  artifactKey: Guid(7a5028287b267fc4f996b8275154cc03) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/SendMessageAction.cs using Guid(7a5028287b267fc4f996b8275154cc03) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f6650701e6cb13e36d0c6bbf7cc58d0e') in 0.008049 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/HeightDifferenceHandler.cs
+  artifactKey: Guid(5a690e067fcc70e41a51bb8f787aa080) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/HeightDifferenceHandler.cs using Guid(5a690e067fcc70e41a51bb8f787aa080) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '88ed733f8177cce19d9da74a5793eab4') in 0.008790 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000114 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/OverTimeEffectHandler.cs
+  artifactKey: Guid(f823ac662e3fce24583b43b66559f45c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/OverTimeEffectHandler.cs using Guid(f823ac662e3fce24583b43b66559f45c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'd0490d037d25bbc05075eecb6179a2ab') in 0.008634 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/InstantiateAction_interface.txt
+  artifactKey: Guid(2993a4b87a8e51d42be6ea4ec718955c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/InstantiateAction_interface.txt using Guid(2993a4b87a8e51d42be6ea4ec718955c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'b3b171e47d3b026d43740551433a8e3b') in 0.006101 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TeleportAction_interface.txt
+  artifactKey: Guid(2612d4b82ecefc34e9b38b294b9c7290) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TeleportAction_interface.txt using Guid(2612d4b82ecefc34e9b38b294b9c7290) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '5be7d6afb6b04f2518b922404eb0ed69') in 0.021244 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/PlaySoundAction_interface.txt
+  artifactKey: Guid(b7041246e69a6ca4581a493e765bf9b2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/PlaySoundAction_interface.txt using Guid(b7041246e69a6ca4581a493e765bf9b2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'ba6ea6122d34419ea342c1217d4639c1') in 0.007062 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/TagCompareHandler_interface.txt
+  artifactKey: Guid(a223550338f19ea4590cab99f6baaa39) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/TagCompareHandler_interface.txt using Guid(a223550338f19ea4590cab99f6baaa39) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '74591fbab76bc4733ea9ce76b42abc27') in 0.020372 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/AttributeValueHandler_interface.txt
+  artifactKey: Guid(35fa1a68f8f76694ba376d2dd27debf0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/AttributeValueHandler_interface.txt using Guid(35fa1a68f8f76694ba376d2dd27debf0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'dfb15de99c4e4131d0737df0c6fd924f') in 0.009728 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/EntityExistHandler.cs
+  artifactKey: Guid(18e3e7cb93c710945abba0ea97aed0ae) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/EntityExistHandler.cs using Guid(18e3e7cb93c710945abba0ea97aed0ae) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '7ce81b903f717a3d16159fc85a596215') in 0.007501 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TransformAction.cs
+  artifactKey: Guid(f3e3503c42a17f644adeff2052e16850) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TransformAction.cs using Guid(f3e3503c42a17f644adeff2052e16850) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '40eea20f13aa382a192c14541e265041') in 0.009118 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Root/CombatRoot.cs
+  artifactKey: Guid(d90e3b450e977314eaef0c300725290b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Root/CombatRoot.cs using Guid(d90e3b450e977314eaef0c300725290b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'd34f194c8c509dcaaede071653cbffd5') in 0.007900 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/CustomDataHandler.cs
+  artifactKey: Guid(ff48b53eb5ed9ec4fbb34e4cf694316d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/CustomDataHandler.cs using Guid(ff48b53eb5ed9ec4fbb34e4cf694316d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '205d566123655b43ec72d91e5b6c61d7') in 0.007972 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/AttributeChangeAction.cs
+  artifactKey: Guid(7742056b817616747b5baa5dc0e0066d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/AttributeChangeAction.cs using Guid(7742056b817616747b5baa5dc0e0066d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '97f47531994c380b846b6a97629de02b') in 0.008596 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/EditorUtils.cs
+  artifactKey: Guid(197c4c747f8cf6e4f8b377f2febc8361) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/EditorUtils.cs using Guid(197c4c747f8cf6e4f8b377f2febc8361) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1756281f1cf17ec52ad74dc539a8ee7e') in 0.007221 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/MathNode.cs
+  artifactKey: Guid(722dbd6be3a489542a1963adbbd130e5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/MathNode.cs using Guid(722dbd6be3a489542a1963adbbd130e5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f355aad8ebe6d2fa939870076d7ec947') in 0.007909 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/HeightDifferenceHandler_interface.txt
+  artifactKey: Guid(65a70586ea6448c4e8a27335be05a2c6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/HeightDifferenceHandler_interface.txt using Guid(65a70586ea6448c4e8a27335be05a2c6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '4c2d5a25f2a14877a16f6280d76fd14b') in 0.035211 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataObject/SGD_Settings.cs
+  artifactKey: Guid(e98c1fb33294dd44682898469c5b349b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataObject/SGD_Settings.cs using Guid(e98c1fb33294dd44682898469c5b349b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '5b2fc2a7792cafe2edc6ba07091be87a') in 0.011871 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/ActionNode.uxml
+  artifactKey: Guid(ab3f9fa3c3761bc4f876bdd0437fe52a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/ActionNode.uxml using Guid(ab3f9fa3c3761bc4f876bdd0437fe52a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a12b6036e0e420cf076adbc996a33265') in 0.028293 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Socket.png
+  artifactKey: Guid(6ad779618c014f1479ba1902c7840f63) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Socket.png using Guid(6ad779618c014f1479ba1902c7840f63) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e6511bdf476417712af1e88e6856db97') in 0.036583 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataObject/Entity.cs
+  artifactKey: Guid(74842f2439efd49449b0862626f8cbfc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataObject/Entity.cs using Guid(74842f2439efd49449b0862626f8cbfc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1e977d3979a6938fab89d5e181b0b84c') in 0.008445 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/ConditionGroup.cs
+  artifactKey: Guid(9c5860ff953666845a5f66caed3efba0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/ConditionGroup.cs using Guid(9c5860ff953666845a5f66caed3efba0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '8514cd1ec31950c6bdec575e87e9de8e') in 0.008352 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Prefabs/AssetLoader.prefab
+  artifactKey: Guid(f71070f623a62814c8245fd20066533f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Prefabs/AssetLoader.prefab using Guid(f71070f623a62814c8245fd20066533f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'dc218ff725a7b28efdaff36789efa9de') in 0.007167 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/VariableNode.cs
+  artifactKey: Guid(5f1f93ce147965b4ea721b8d208069b2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/VariableNode.cs using Guid(5f1f93ce147965b4ea721b8d208069b2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '4f21bcb031a8f3bc0eb587219125cab8') in 0.006764 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/SendMessageAction_interface.txt
+  artifactKey: Guid(b8bdcb301b1b1684cb07e65ef263ff04) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/SendMessageAction_interface.txt using Guid(b8bdcb301b1b1684cb07e65ef263ff04) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '39b49c68e4415bae77c673a297f7e734') in 0.022679 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Presets/DoT_Damage.asset
+  artifactKey: Guid(7b4a9269a8479674aa1aa4bd124272a3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Presets/DoT_Damage.asset using Guid(7b4a9269a8479674aa1aa4bd124272a3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '19ca8cf43ba56546704ad54dfcd2ec82') in 0.046401 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Tools/CustomGraphInterfaceMenu.cs
+  artifactKey: Guid(855fa461fa26f084a98eb4b4672b8ec4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Tools/CustomGraphInterfaceMenu.cs using Guid(855fa461fa26f084a98eb4b4672b8ec4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '7c250ce39e533447b849a8307fd1ef3a') in 0.010361 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomLabel.uxml
+  artifactKey: Guid(4c8c9f757b5d9ef4c9d1484459733ad9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomLabel.uxml using Guid(4c8c9f757b5d9ef4c9d1484459733ad9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '4cb7532579a397cdbbac4becbb2f40c2') in 0.023365 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/AngleDifferenceHandler.cs
+  artifactKey: Guid(ad42ee2d579254a41822f0237e289c20) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/AngleDifferenceHandler.cs using Guid(ad42ee2d579254a41822f0237e289c20) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'f3906914f45ec9b897055e1890d78265') in 0.007552 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Add.png
+  artifactKey: Guid(9bee6850590722f4a82827a58382c5c1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Add.png using Guid(9bee6850590722f4a82827a58382c5c1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a3afd6fce96a1474d313d139e3d80f7d') in 0.054517 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/EntityNode.uxml
+  artifactKey: Guid(f1ae61caa63300042b585647eea22815) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/EntityNode.uxml using Guid(f1ae61caa63300042b585647eea22815) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '335f983c68a9500d0d9a8d2f73e1d1e1') in 0.058822 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/DataObject/AttributeClass.cs
+  artifactKey: Guid(07c3bc69eecf49749a99ed6b7e863800) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/DataObject/AttributeClass.cs using Guid(07c3bc69eecf49749a99ed6b7e863800) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c6a5f6eff0fc28546a43734e178569bf') in 0.007685 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Lock.png
+  artifactKey: Guid(f10092d333e575d42882e780e6dd28be) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Lock.png using Guid(f10092d333e575d42882e780e6dd28be) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'cdebfaa2b1c55940275d379cae4a7511') in 0.054904 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Down.png
+  artifactKey: Guid(9213d23cf1681d247924ef84ec8ba0f3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Down.png using Guid(9213d23cf1681d247924ef84ec8ba0f3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'e60a48e06ad9caabfc25eb31d3549114') in 0.057947 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/Core/Graph/EntityClass.cs
+  artifactKey: Guid(205225b229a55dc4fb27c090418fcc77) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/Core/Graph/EntityClass.cs using Guid(205225b229a55dc4fb27c090418fcc77) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '5a85c6a101d8a6aada1540e9dbb28927') in 0.011541 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In/HDRP_Demo.unitypackage
+  artifactKey: Guid(b69de3544e53f6648847b4864fba0ff1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In/HDRP_Demo.unitypackage using Guid(b69de3544e53f6648847b4864fba0ff1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'ab0e5f7e08ac45f7a1d7e24ac41c651c') in 0.004397 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/CustomDataHandler_interface.txt
+  artifactKey: Guid(c4b35fdc214a6ed47beb7f53e152019a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/CustomDataHandler_interface.txt using Guid(c4b35fdc214a6ed47beb7f53e152019a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '0f9cfe759007cecef74369a6b7deb07f') in 0.044182 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TransformAction_interface.txt
+  artifactKey: Guid(e1e9c691216b7554a987f117dcbaa37b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Action/TransformAction_interface.txt using Guid(e1e9c691216b7554a987f117dcbaa37b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '73a4c59d5ca33325ec0460d2d18e084e') in 0.109646 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/HandlerNode.uxml
+  artifactKey: Guid(5c850be07dbd8de41989a2fa00af5bfa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/HandlerNode.uxml using Guid(5c850be07dbd8de41989a2fa00af5bfa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'a70c430358d239ed94a186de06977ebe') in 0.020291 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/OverTimeEffectHandler_interface.txt
+  artifactKey: Guid(bb86fabe320b8a94581c3b705f51bfe8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/OverTimeEffectHandler_interface.txt using Guid(bb86fabe320b8a94581c3b705f51bfe8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c1d38e3e8f7709235d835b096f035b83') in 0.035674 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomString_Variable.uxml
+  artifactKey: Guid(8cc4fc1a162531446a8cd5ce2f8a6e40) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/CustomString_Variable.uxml using Guid(8cc4fc1a162531446a8cd5ce2f8a6e40) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '7eeaaee8d2a17946be6f67192c613775') in 0.027814 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/Nodes/NodeBaseEditor.cs
+  artifactKey: Guid(9ea2406bf36295e409d6b5ef0931ac33) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/Nodes/NodeBaseEditor.cs using Guid(9ea2406bf36295e409d6b5ef0931ac33) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '96ec1d0fe4253d9bbeb55ab67f8f94b2') in 0.008952 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Paste.png
+  artifactKey: Guid(5e18fb5d8a087a8438a9ae2a2d09a750) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Paste.png using Guid(5e18fb5d8a087a8438a9ae2a2d09a750) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'be59ea01ff9779fc01df0372749e725e') in 0.037468 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Editor/GraphLogo.png
+  artifactKey: Guid(fe6f0cbf7d9a9fe468d2da661c2de0c9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/GraphLogo.png using Guid(fe6f0cbf7d9a9fe468d2da661c2de0c9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c359f7965126c52207057dfefc813d60') in 0.021406 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/DistanceHandler.cs
+  artifactKey: Guid(7c3152e00127c3249abf9dc55f8e2db7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/CustomClass/Handler/DistanceHandler.cs using Guid(7c3152e00127c3249abf9dc55f8e2db7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'd8b23203f2c856f1a6db6803c92824ad') in 0.008458 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SoftKitty/Shared/Editor/LightBox.png
+  artifactKey: Guid(cd9455fb05d0b7a42b436e60affc238f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/LightBox.png using Guid(cd9455fb05d0b7a42b436e60affc238f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1f9334523116e8cfd607c735442c253e') in 0.023891 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/SoundManager.cs
+  artifactKey: Guid(6b0be8e2e2036394da6e6360d4ea0309) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/SoundManager.cs using Guid(6b0be8e2e2036394da6e6360d4ea0309) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '60e7c0942db4b9a8fcf828f1dc249ba5') in 0.011025 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SoftKitty/Shared/Scripts/AssetLoader.cs
+  artifactKey: Guid(116f85fe3c4d4b14384678eef27b3261) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Scripts/AssetLoader.cs using Guid(116f85fe3c4d4b14384678eef27b3261) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'c9068f30f2fd1abb9a28e285e834b372') in 0.007718 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SoftKitty/Shared/Editor/Graph/UXML/BranchNode.uxml
+  artifactKey: Guid(a434f6191266da843b8fe0c0c0f91f40) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/SoftKitty/Shared/Editor/Graph/UXML/BranchNode.uxml using Guid(a434f6191266da843b8fe0c0c0f91f40) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '729266b2749c336d668f2c6df7ad0be7') in 0.034040 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 10.700678 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/SampleScene.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '2418d44e161e3ce2e8daeaa5c00c20e4') in 0.000744 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 9.192264 seconds.
+  path: Assets/SoftKitty/Shared
+  artifactKey: Guid(22935d64ed9170749ba738f9c07bab7f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SoftKitty/Shared using Guid(22935d64ed9170749ba738f9c07bab7f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'cb51a37107f79e38d989815166c0090b') in 0.000804 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 7.660456 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo
+  artifactKey: Guid(fbea38449eb4cba458dded9889f6b5ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo using Guid(fbea38449eb4cba458dded9889f6b5ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '8f9dbb4dc4eefcf4df4d805c07d8956f') in 0.000613 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.759065 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In
+  artifactKey: Guid(83598e031a290eb4cb258df9e613354b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In using Guid(83598e031a290eb4cb258df9e613354b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '1808618d75ce3156788487556d85dc85') in 0.000531 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.902770 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In/URP_Demo.unitypackage
+  artifactKey: Guid(ad017647dd9cddd4a9f64182d5c0a970) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/HDRP_URP_Built-In/URP_Demo.unitypackage using Guid(ad017647dd9cddd4a9f64182d5c0a970) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '9a214b14e72d5927d4a86e335d30aa74') in 0.014031 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.203 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.954 seconds
+Domain Reload Profiling: 3138ms
+	BeginReloadAssembly (394ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (15ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (55ms)
+	RebuildCommonClasses (74ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (110ms)
+	LoadAllAssembliesAndSetupDomain (568ms)
+		LoadAssemblies (796ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (35ms)
+			TypeCache.Refresh (17ms)
+				TypeCache.ScanAssembly (9ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1955ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1024ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (65ms)
+			SetLoadedEditorAssemblies (10ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (184ms)
+			ProcessInitializeOnLoadAttributes (673ms)
+			ProcessInitializeOnLoadMethodAttributes (36ms)
+			AfterProcessingInitializeOnLoad (56ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+Refreshing native plugins compatible for Editor in 5.79 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3390 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (28.5 KB). Loaded Objects now: 3874.
+Memory consumption went from 124.0 MB to 124.0 MB.
+Total: 3.049800 ms (FindLiveObjects: 0.274900 ms CreateObjectMapping: 0.233900 ms MarkObjects: 2.488500 ms  DeleteObjects: 0.051500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/HealthBarUi.cs: 0ac8c777ee2c615d21f20a29ea43b06d -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/PlayerControl.cs: 2ca72a2930bf0cd766567772336628af -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/OteUi.cs: dea0cb672a872f3db200326a3db4df78 -> 
+  custom:scripting/monoscript/fileName/CameraControl.cs: c744654ebcc7f36e9296a8357d29e05b -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NpcControl.cs: 996bdbff0de15ae32977649683d352d9 -> 
+  custom:scripting/monoscript/fileName/DemoUi.cs: e8123bf1922787dfd52528e1e3ebfa4b -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/CharacterControl.cs: 65f798c0d6cf66dbd60166e6d32cc8bf -> 
+  custom:scripting/monoscript/fileName/EnemyControl.cs: 66f9afae4c7c8e12fe5af6998053a81a -> 
+  custom:scripting/monoscript/fileName/DamageUi.cs: 09d658dbd5144ab5f1e4f1d45d36d5f3 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction.cs: 79ca2d29f7903d7962352e25fffa6aad -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/DemoManager.cs: 05e8eee7ef5c23c4c81fee0f01ff67a7 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction_Inspector.cs: c5bcbd32b00379d4ec8e607294c7afc3 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/StatsUi.cs: 0285224df80f291c9eaf7f016539e43d -> 
+  custom:scripting/monoscript/fileName/HealthBarManager.cs: a8d56ea93dae3b96cf85cbd57eebee9e -> 
+  custom:scripting/monoscript/fileName/DamageReciever.cs: 39bc6403daf2abfc4e66e1aa38067841 -> 
+  custom:scripting/monoscript/fileName/LootPack.cs: 2ec7e196ebc47004828fea0d4759f607 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: df0efe85b01a5ef9f75fbd25f62cbf61 -> fe7d9231f373bbc288e74020915404f4
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: d12ed16f90bb828ae8811c1d57357fae -> a2fbeb7af063ec1085d1f3d2c41ff54a
+========================================================================
+Received Import Request.
+  Time since last request: 5589.698210 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/Scenes
+  artifactKey: Guid(1f5be576f9a601d4a9efade8a6b08a57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/Scenes using Guid(1f5be576f9a601d4a9efade8a6b08a57) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '5a273bb364942bbb07141cdaa832e105') in 0.003632 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.223470 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/Scenes/DemoScene.unity
+  artifactKey: Guid(33e621d0f4cd96646a4717d45310ae20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/Scenes/DemoScene.unity using Guid(33e621d0f4cd96646a4717d45310ae20) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '751a8f3523719fb5de0d7e5e3c9ee424') in 0.002755 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.537256 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/Scenes/DemoSceneAssets
+  artifactKey: Guid(db5fd6c29d7dc004e9ad0ef76118b5ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/Scenes/DemoSceneAssets using Guid(db5fd6c29d7dc004e9ad0ef76118b5ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: '03699b1c7a12cfcd27aed37b21aff9b3') in 0.001922 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.744220 seconds.
+  path: Assets/SoftKitty/MasterCombatCore/Demo/Scenes/DemoScene
+  artifactKey: Guid(d24aba75355d4bc4085f91154c43d574) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SoftKitty/MasterCombatCore/Demo/Scenes/DemoScene using Guid(d24aba75355d4bc4085f91154c43d574) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+ -> (artifact id: 'da40e2880b99ce5f1f3d984ac9a497b6') in 0.000634 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 7.41 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (0.9 KB). Loaded Objects now: 3874.
+Memory consumption went from 70.9 MB to 70.9 MB.
+Total: 3.809400 ms (FindLiveObjects: 0.309400 ms CreateObjectMapping: 0.259600 ms MarkObjects: 3.212500 ms  DeleteObjects: 0.026300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/HealthBarUi.cs: 0ac8c777ee2c615d21f20a29ea43b06d -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/PlayerControl.cs: 2ca72a2930bf0cd766567772336628af -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/OteUi.cs: dea0cb672a872f3db200326a3db4df78 -> 
+  custom:scripting/monoscript/fileName/CameraControl.cs: c744654ebcc7f36e9296a8357d29e05b -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NpcControl.cs: 996bdbff0de15ae32977649683d352d9 -> 
+  custom:scripting/monoscript/fileName/DemoUi.cs: e8123bf1922787dfd52528e1e3ebfa4b -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/CharacterControl.cs: 65f798c0d6cf66dbd60166e6d32cc8bf -> 
+  custom:scripting/monoscript/fileName/EnemyControl.cs: 66f9afae4c7c8e12fe5af6998053a81a -> 
+  custom:scripting/monoscript/fileName/DamageUi.cs: 09d658dbd5144ab5f1e4f1d45d36d5f3 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction.cs: 79ca2d29f7903d7962352e25fffa6aad -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/DemoManager.cs: 05e8eee7ef5c23c4c81fee0f01ff67a7 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction_Inspector.cs: c5bcbd32b00379d4ec8e607294c7afc3 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/StatsUi.cs: 0285224df80f291c9eaf7f016539e43d -> 
+  custom:scripting/monoscript/fileName/HealthBarManager.cs: a8d56ea93dae3b96cf85cbd57eebee9e -> 
+  custom:scripting/monoscript/fileName/DamageReciever.cs: 39bc6403daf2abfc4e66e1aa38067841 -> 
+  custom:scripting/monoscript/fileName/LootPack.cs: 2ec7e196ebc47004828fea0d4759f607 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: df0efe85b01a5ef9f75fbd25f62cbf61 -> fe7d9231f373bbc288e74020915404f4
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: d12ed16f90bb828ae8811c1d57357fae -> a2fbeb7af063ec1085d1f3d2c41ff54a
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 9.19 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (3.1 KB). Loaded Objects now: 3874.
+Memory consumption went from 71.1 MB to 71.1 MB.
+Total: 3.674300 ms (FindLiveObjects: 0.349700 ms CreateObjectMapping: 0.415600 ms MarkObjects: 2.885400 ms  DeleteObjects: 0.022500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/HealthBarUi.cs: 0ac8c777ee2c615d21f20a29ea43b06d -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/PlayerControl.cs: 2ca72a2930bf0cd766567772336628af -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/OteUi.cs: dea0cb672a872f3db200326a3db4df78 -> 
+  custom:scripting/monoscript/fileName/CameraControl.cs: c744654ebcc7f36e9296a8357d29e05b -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NpcControl.cs: 996bdbff0de15ae32977649683d352d9 -> 
+  custom:scripting/monoscript/fileName/DemoUi.cs: e8123bf1922787dfd52528e1e3ebfa4b -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/CharacterControl.cs: 65f798c0d6cf66dbd60166e6d32cc8bf -> 
+  custom:scripting/monoscript/fileName/EnemyControl.cs: 66f9afae4c7c8e12fe5af6998053a81a -> 
+  custom:scripting/monoscript/fileName/DamageUi.cs: 09d658dbd5144ab5f1e4f1d45d36d5f3 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction.cs: 79ca2d29f7903d7962352e25fffa6aad -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/DemoManager.cs: 05e8eee7ef5c23c4c81fee0f01ff67a7 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction_Inspector.cs: c5bcbd32b00379d4ec8e607294c7afc3 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/StatsUi.cs: 0285224df80f291c9eaf7f016539e43d -> 
+  custom:scripting/monoscript/fileName/HealthBarManager.cs: a8d56ea93dae3b96cf85cbd57eebee9e -> 
+  custom:scripting/monoscript/fileName/DamageReciever.cs: 39bc6403daf2abfc4e66e1aa38067841 -> 
+  custom:scripting/monoscript/fileName/LootPack.cs: 2ec7e196ebc47004828fea0d4759f607 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: df0efe85b01a5ef9f75fbd25f62cbf61 -> fe7d9231f373bbc288e74020915404f4
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: d12ed16f90bb828ae8811c1d57357fae -> a2fbeb7af063ec1085d1f3d2c41ff54a
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.931 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+[ScriptCompilation] NOT recompiling all scripts because this is an import worker process. Reason to compile was: Define symbols changed
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in 30.743 seconds
+Domain Reload Profiling: 32619ms
+	BeginReloadAssembly (626ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (11ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (63ms)
+	RebuildCommonClasses (64ms)
+	RebuildNativeTypeToScriptingClass (113ms)
+	initialDomainReloadingComplete (215ms)
+	LoadAllAssembliesAndSetupDomain (857ms)
+		LoadAssemblies (1158ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (172ms)
+			TypeCache.Refresh (138ms)
+				TypeCache.ScanAssembly (119ms)
+			ScanForSourceGeneratedMonoScriptInfo (21ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (30744ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (4072ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (80ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (1737ms)
+			ProcessInitializeOnLoadAttributes (1972ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
+			AfterProcessingInitializeOnLoad (222ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (46ms)
+Refreshing native plugins compatible for Editor in 4.21 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3391 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (28.5 KB). Loaded Objects now: 3878.
+Memory consumption went from 124.3 MB to 124.2 MB.
+Total: 3.116300 ms (FindLiveObjects: 0.277600 ms CreateObjectMapping: 0.389300 ms MarkObjects: 2.409100 ms  DeleteObjects: 0.039400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/HealthBarUi.cs: 0ac8c777ee2c615d21f20a29ea43b06d -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/PlayerControl.cs: 2ca72a2930bf0cd766567772336628af -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/OteUi.cs: dea0cb672a872f3db200326a3db4df78 -> 
+  custom:scripting/monoscript/fileName/CameraControl.cs: c744654ebcc7f36e9296a8357d29e05b -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NpcControl.cs: 996bdbff0de15ae32977649683d352d9 -> 
+  custom:scripting/monoscript/fileName/DemoUi.cs: e8123bf1922787dfd52528e1e3ebfa4b -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/CharacterControl.cs: 65f798c0d6cf66dbd60166e6d32cc8bf -> 
+  custom:scripting/monoscript/fileName/EnemyControl.cs: 66f9afae4c7c8e12fe5af6998053a81a -> 
+  custom:scripting/monoscript/fileName/DamageUi.cs: 09d658dbd5144ab5f1e4f1d45d36d5f3 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction.cs: 79ca2d29f7903d7962352e25fffa6aad -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/DemoManager.cs: 05e8eee7ef5c23c4c81fee0f01ff67a7 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction_Inspector.cs: c5bcbd32b00379d4ec8e607294c7afc3 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/StatsUi.cs: 0285224df80f291c9eaf7f016539e43d -> 
+  custom:scripting/monoscript/fileName/HealthBarManager.cs: a8d56ea93dae3b96cf85cbd57eebee9e -> 
+  custom:scripting/precompiled-assembly-types:UnityEngine.UI: 7ac2e4ab0e1385bc66dd6dd258282fe3 -> f762135bac905e34e2b540c872c48817
+  custom:scripting/monoscript/fileName/DamageReciever.cs: 39bc6403daf2abfc4e66e1aa38067841 -> 
+  custom:scripting/monoscript/fileName/LootPack.cs: 2ec7e196ebc47004828fea0d4759f607 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: df0efe85b01a5ef9f75fbd25f62cbf61 -> fe7d9231f373bbc288e74020915404f4
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: d12ed16f90bb828ae8811c1d57357fae -> a2fbeb7af063ec1085d1f3d2c41ff54a
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.974 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+[ScriptCompilation] NOT recompiling all scripts because this is an import worker process. Reason to compile was: Define symbols changed
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.946 seconds
+Domain Reload Profiling: 2905ms
+	BeginReloadAssembly (341ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (46ms)
+	RebuildCommonClasses (67ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (88ms)
+	LoadAllAssembliesAndSetupDomain (445ms)
+		LoadAssemblies (664ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (17ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1947ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1041ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (66ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (188ms)
+			ProcessInitializeOnLoadAttributes (681ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (60ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (37ms)
+Refreshing native plugins compatible for Editor in 3.81 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3391 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (28.5 KB). Loaded Objects now: 3882.
+Memory consumption went from 124.3 MB to 124.2 MB.
+Total: 2.881700 ms (FindLiveObjects: 0.291100 ms CreateObjectMapping: 0.293200 ms MarkObjects: 2.257600 ms  DeleteObjects: 0.039100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/HealthBarUi.cs: 0ac8c777ee2c615d21f20a29ea43b06d -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/PlayerControl.cs: 2ca72a2930bf0cd766567772336628af -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/OteUi.cs: dea0cb672a872f3db200326a3db4df78 -> 
+  custom:scripting/monoscript/fileName/CameraControl.cs: c744654ebcc7f36e9296a8357d29e05b -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NpcControl.cs: 996bdbff0de15ae32977649683d352d9 -> 
+  custom:scripting/monoscript/fileName/DemoUi.cs: e8123bf1922787dfd52528e1e3ebfa4b -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/CharacterControl.cs: 65f798c0d6cf66dbd60166e6d32cc8bf -> 
+  custom:scripting/monoscript/fileName/EnemyControl.cs: 66f9afae4c7c8e12fe5af6998053a81a -> 
+  custom:scripting/monoscript/fileName/DamageUi.cs: 09d658dbd5144ab5f1e4f1d45d36d5f3 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction.cs: 79ca2d29f7903d7962352e25fffa6aad -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/DemoManager.cs: 05e8eee7ef5c23c4c81fee0f01ff67a7 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/DemoIntroduction_Inspector.cs: c5bcbd32b00379d4ec8e607294c7afc3 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/StatsUi.cs: 0285224df80f291c9eaf7f016539e43d -> 
+  custom:scripting/monoscript/fileName/HealthBarManager.cs: a8d56ea93dae3b96cf85cbd57eebee9e -> 
+  custom:scripting/precompiled-assembly-types:UnityEngine.UI: 7ac2e4ab0e1385bc66dd6dd258282fe3 -> f762135bac905e34e2b540c872c48817
+  custom:scripting/monoscript/fileName/DamageReciever.cs: 39bc6403daf2abfc4e66e1aa38067841 -> 
+  custom:scripting/monoscript/fileName/LootPack.cs: 2ec7e196ebc47004828fea0d4759f607 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: df0efe85b01a5ef9f75fbd25f62cbf61 -> fe7d9231f373bbc288e74020915404f4
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: d12ed16f90bb828ae8811c1d57357fae -> a2fbeb7af063ec1085d1f3d2c41ff54a
